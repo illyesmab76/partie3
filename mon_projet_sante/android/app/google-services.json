@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "236967285418",
+    "project_id": "projet3mobile",
+    "storage_bucket": "projet3mobile.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:236967285418:android:63cc9cf12ca5c0fea176d3",
+        "android_client_info": {
+          "package_name": "com.example.mon_projet_sante"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEqoqJMN6VngopCQvE8SiDMVuIO7zBPHA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
